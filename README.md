@@ -123,7 +123,56 @@ Refinamento de Prompts: Fornecer contexto, tom de voz da marca e objetivos claro
 Segurança e Ética por Design: Anonimizar dados sensíveis, evitar o treinamento com dados enviesados e auditar os algoritmos periodicamente.
 Medição de Sucesso Abrangente: Utilizar métricas que combinem eficiência (TMA, FCR) com experiência (NPS, CES) e resultados de negócio (ROI, LTV).
   
-- Glossário
+- ### 📚 Glossário
+
+**Algoritmo:** Sequência lógica e finita de instruções programadas para atingir um objetivo específico, como processar dados e gerar respostas.
+
+**Análise de Sentimento:** Tecnologia que utiliza IA para identificar o tom emocional (positivo, negativo ou neutro) nas mensagens dos clientes, permitindo ajustar o atendimento em tempo real.
+
+**Aprendizado de Máquina (Machine Learning - ML):** Capacidade de sistemas aprenderem com dados e melhorarem seu desempenho sem serem explicitamente programados para cada tarefa.
+
+**Assistente Virtual:** Sistema automatizado que interage com clientes por texto ou voz para resolver dúvidas, agendar serviços ou orientar decisões.
+
+**Chatbot:** Interface de conversa automatizada, geralmente baseada em NLP, utilizada em sites e aplicativos para atendimento ao cliente.
+
+**Copiloto (Copilot):** Ferramenta de IA que auxilia o atendente humano, sugerindo respostas, resumindo interações e automatizando tarefas.
+
+**CSAT (Customer Satisfaction Score):** Métrica que mede a satisfação do cliente em relação a um atendimento ou serviço.
+
+**Escalabilidade:** Capacidade de um sistema lidar com grande volume de atendimentos simultâneos sem perda de qualidade.
+
+**Explicabilidade (XAI):** Princípio que garante que as decisões da IA sejam compreensíveis e justificáveis.
+
+**FCR (First Contact Resolution):** Indicador que mede a resolução de problemas no primeiro contato com o cliente.
+
+**Hiperpersonalização:** Uso de dados para oferecer experiências altamente personalizadas para cada cliente.
+
+**Human-in-the-loop:** Modelo em que humanos supervisionam e validam decisões da IA.
+
+**IA Agêntica:** Sistemas autônomos capazes de executar tarefas completas com mínima intervenção humana.
+
+**IA Generativa:** Tecnologia capaz de criar conteúdos e respostas originais com base em grandes volumes de dados.
+
+**IA Responsável:** Abordagem que garante uso ético, transparente e justo da IA.
+
+**Jornada do Cliente:** Caminho completo do cliente na interação com uma empresa, do primeiro contato ao pós-venda.
+
+**NLP (Processamento de Linguagem Natural):** Tecnologia que permite que máquinas entendam e respondam à linguagem humana.
+
+**NPS (Net Promoter Score):** Métrica que mede a lealdade do cliente e a probabilidade de recomendação.
+
+**Omnichannel:** Integração de múltiplos canais de atendimento, mantendo a continuidade da experiência do cliente.
+
+**Predição (Análise Preditiva):** Uso de dados para antecipar comportamentos e necessidades dos clientes.
+
+**Prompt:** Instrução dada à IA para orientar o tipo de resposta gerada.
+
+**TMA (Tempo Médio de Atendimento):** Tempo médio gasto em um atendimento.
+
+**Transparência:** Prática de informar ao cliente o uso de IA e como decisões são tomadas.
+
+**Viés (Bias):** Tendência ou erro sistemático que pode gerar decisões injustas na IA.
+
 - Prompts úteis
  . Como usar IA para melhorar experiência do cliente?
  . Os clientes aprovam os atendimentos realizados pela IA?
